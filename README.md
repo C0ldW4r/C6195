@@ -1,6 +1,6 @@
 # C6195.github.io
 
-A responsive developer showcase hosted with GitHub Pages.
+A responsive investigator showcase hosted with GitHub Pages.
 
 Open `index.html` directly or serve the folder locally:
 
